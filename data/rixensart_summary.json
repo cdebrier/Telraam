@@ -303,33 +303,33 @@
     },
     "year": {
       "modes": {
-        "car": 764141,
-        "heavy": 43805,
-        "bike": 37561,
-        "pedestrian": 12755,
-        "night": 173268
+        "car": 775877,
+        "heavy": 44867,
+        "bike": 37320,
+        "pedestrian": 12621,
+        "night": 184206
       },
       "days_with_data": 364,
       "coverage": 1.0,
-      "v85": 53.8,
-      "v85_hours": 61,
+      "v85": 54.0,
+      "v85_hours": 62,
       "per_day": {
-        "vehicles": 2220,
-        "cars": 2099,
-        "heavy": 120,
+        "vehicles": 2255,
+        "cars": 2132,
+        "heavy": 123,
         "bikes": 103,
         "pedestrians": 35,
-        "night": 476
+        "night": 506
       },
-      "active_pct": 5.9,
+      "active_pct": 5.7,
       "mode_pct": {
-        "car": 89.0,
-        "heavy": 5.1,
-        "bike": 4.4,
-        "pedestrian": 1.5
+        "car": 89.1,
+        "heavy": 5.2,
+        "bike": 4.3,
+        "pedestrian": 1.4
       },
-      "start": "2025-11-17",
-      "end": "2026-11-15"
+      "start": "2025-12-01",
+      "end": "2026-11-29"
     },
     "profile": {
       "road_width_m": 6.0,
@@ -347,7 +347,7 @@
       "congestion_pct": null,
       "safety_10": 4.0,
       "quality_10": 1.0,
-      "fetched_at": "2026-11-16"
+      "fetched_at": "2026-11-30"
     },
     "associated_travaux": [
       {
@@ -711,33 +711,33 @@
     },
     "year": {
       "modes": {
-        "car": 146771,
-        "heavy": 8533,
-        "bike": 1173,
-        "pedestrian": 4366,
-        "night": 109952
+        "car": 83837,
+        "heavy": 4704,
+        "bike": 648,
+        "pedestrian": 3124,
+        "night": 70689
       },
-      "days_with_data": 33,
-      "coverage": 0.09,
-      "v85": 39.0,
-      "v85_hours": 11,
+      "days_with_data": 19,
+      "coverage": 0.05,
+      "v85": 38.1,
+      "v85_hours": 9,
       "per_day": {
-        "vehicles": 4706,
-        "cars": 4448,
-        "heavy": 259,
-        "bikes": 36,
-        "pedestrians": 132,
-        "night": 3332
+        "vehicles": 4660,
+        "cars": 4412,
+        "heavy": 248,
+        "bikes": 34,
+        "pedestrians": 164,
+        "night": 3720
       },
-      "active_pct": 3.4,
+      "active_pct": 4.1,
       "mode_pct": {
-        "car": 91.3,
-        "heavy": 5.3,
+        "car": 90.8,
+        "heavy": 5.1,
         "bike": 0.7,
-        "pedestrian": 2.7
+        "pedestrian": 3.4
       },
-      "start": "2025-11-17",
-      "end": "2026-11-15"
+      "start": "2025-12-01",
+      "end": "2026-11-29"
     },
     "profile": {
       "road_width_m": 10.0,
@@ -755,7 +755,7 @@
       "congestion_pct": 50.0,
       "safety_10": 5.0,
       "quality_10": 5.0,
-      "fetched_at": "2026-11-16"
+      "fetched_at": "2026-11-30"
     },
     "associated_travaux": [
       {
@@ -1079,23 +1079,23 @@
     },
     "year": {
       "modes": {
-        "car": 2718950,
-        "heavy": 239849,
-        "bike": 74865,
-        "pedestrian": 26490,
-        "night": 301311
+        "car": 2725334,
+        "heavy": 240690,
+        "bike": 74866,
+        "pedestrian": 26364,
+        "night": 288681
       },
       "days_with_data": 364,
       "coverage": 1.0,
-      "v85": 50.2,
-      "v85_hours": 63,
+      "v85": 50.3,
+      "v85_hours": 62,
       "per_day": {
-        "vehicles": 8129,
-        "cars": 7470,
-        "heavy": 659,
+        "vehicles": 8148,
+        "cars": 7487,
+        "heavy": 661,
         "bikes": 206,
-        "pedestrians": 73,
-        "night": 828
+        "pedestrians": 72,
+        "night": 793
       },
       "active_pct": 3.3,
       "mode_pct": {
@@ -1104,8 +1104,8 @@
         "bike": 2.4,
         "pedestrian": 0.9
       },
-      "start": "2025-11-17",
-      "end": "2026-11-15"
+      "start": "2025-12-01",
+      "end": "2026-11-29"
     },
     "profile": {
       "road_width_m": 4.0,
@@ -1123,7 +1123,7 @@
       "congestion_pct": 40.0,
       "safety_10": 1.0,
       "quality_10": 4.0,
-      "fetched_at": "2026-11-16"
+      "fetched_at": "2026-11-30"
     },
     "associated_travaux": [
       {
@@ -1455,33 +1455,33 @@
     },
     "year": {
       "modes": {
-        "car": 1063966,
-        "heavy": 60147,
-        "bike": 25147,
-        "pedestrian": 13138,
-        "night": 168294
+        "car": 1072103,
+        "heavy": 60190,
+        "bike": 25113,
+        "pedestrian": 13212,
+        "night": 171772
       },
       "days_with_data": 364,
       "coverage": 1.0,
-      "v85": 56.5,
+      "v85": 56.7,
       "v85_hours": 62,
       "per_day": {
-        "vehicles": 3088,
-        "cars": 2923,
+        "vehicles": 3111,
+        "cars": 2945,
         "heavy": 165,
         "bikes": 69,
         "pedestrians": 36,
-        "night": 462
+        "night": 472
       },
       "active_pct": 3.3,
       "mode_pct": {
-        "car": 91.5,
-        "heavy": 5.2,
-        "bike": 2.2,
+        "car": 91.6,
+        "heavy": 5.1,
+        "bike": 2.1,
         "pedestrian": 1.1
       },
-      "start": "2025-11-17",
-      "end": "2026-11-15"
+      "start": "2025-12-01",
+      "end": "2026-11-29"
     },
     "profile": {
       "road_width_m": 5.0,
@@ -1499,7 +1499,7 @@
       "congestion_pct": 0.0,
       "safety_10": 3.0,
       "quality_10": 7.0,
-      "fetched_at": "2026-11-16"
+      "fetched_at": "2026-11-30"
     },
     "associated_travaux": [
       {
@@ -1819,33 +1819,33 @@
     },
     "year": {
       "modes": {
-        "car": 508649,
-        "heavy": 23544,
-        "bike": 19135,
-        "pedestrian": 18900,
-        "night": 96180
+        "car": 499590,
+        "heavy": 23199,
+        "bike": 18732,
+        "pedestrian": 18786,
+        "night": 88892
       },
-      "days_with_data": 364,
+      "days_with_data": 363,
       "coverage": 1.0,
-      "v85": 58.1,
+      "v85": 58.7,
       "v85_hours": 62,
       "per_day": {
-        "vehicles": 1462,
-        "cars": 1397,
-        "heavy": 65,
-        "bikes": 53,
+        "vehicles": 1440,
+        "cars": 1376,
+        "heavy": 64,
+        "bikes": 52,
         "pedestrians": 52,
-        "night": 264
+        "night": 245
       },
       "active_pct": 6.7,
       "mode_pct": {
         "car": 89.2,
         "heavy": 4.1,
-        "bike": 3.4,
-        "pedestrian": 3.3
+        "bike": 3.3,
+        "pedestrian": 3.4
       },
-      "start": "2025-11-17",
-      "end": "2026-11-15"
+      "start": "2025-12-01",
+      "end": "2026-11-29"
     },
     "profile": {
       "road_width_m": 4.0,
@@ -1863,7 +1863,7 @@
       "congestion_pct": null,
       "safety_10": 10.0,
       "quality_10": 10.0,
-      "fetched_at": "2026-11-16"
+      "fetched_at": "2026-11-30"
     },
     "associated_travaux": [
       {
@@ -2215,33 +2215,33 @@
     },
     "year": {
       "modes": {
-        "car": 1551500,
-        "heavy": 101602,
-        "bike": 60627,
-        "pedestrian": 33594,
-        "night": 323771
+        "car": 1532718,
+        "heavy": 99080,
+        "bike": 60683,
+        "pedestrian": 33212,
+        "night": 318087
       },
       "days_with_data": 359,
       "coverage": 0.99,
-      "v85": 51.0,
+      "v85": 50.9,
       "v85_hours": 62,
       "per_day": {
-        "vehicles": 4605,
-        "cars": 4322,
-        "heavy": 283,
+        "vehicles": 4545,
+        "cars": 4269,
+        "heavy": 276,
         "bikes": 169,
-        "pedestrians": 94,
-        "night": 902
+        "pedestrians": 93,
+        "night": 886
       },
       "active_pct": 5.4,
       "mode_pct": {
         "car": 88.8,
-        "heavy": 5.8,
+        "heavy": 5.7,
         "bike": 3.5,
         "pedestrian": 1.9
       },
-      "start": "2025-11-17",
-      "end": "2026-11-15"
+      "start": "2025-12-01",
+      "end": "2026-11-29"
     },
     "profile": {
       "road_width_m": 4.0,
@@ -2259,7 +2259,7 @@
       "congestion_pct": null,
       "safety_10": 3.0,
       "quality_10": 3.0,
-      "fetched_at": "2026-11-16"
+      "fetched_at": "2026-11-30"
     },
     "associated_travaux": [
       {
@@ -2602,33 +2602,33 @@
     },
     "year": {
       "modes": {
-        "car": 350606,
-        "heavy": 43104,
-        "bike": 15373,
-        "pedestrian": 32193,
-        "night": 94990
+        "car": 344133,
+        "heavy": 42172,
+        "bike": 15179,
+        "pedestrian": 31489,
+        "night": 92820
       },
       "days_with_data": 364,
       "coverage": 1.0,
-      "v85": 46.4,
-      "v85_hours": 61,
+      "v85": 46.6,
+      "v85_hours": 60,
       "per_day": {
-        "vehicles": 1082,
-        "cars": 963,
-        "heavy": 118,
+        "vehicles": 1061,
+        "cars": 945,
+        "heavy": 116,
         "bikes": 42,
-        "pedestrians": 88,
-        "night": 261
+        "pedestrians": 87,
+        "night": 255
       },
       "active_pct": 10.8,
       "mode_pct": {
         "car": 79.5,
-        "heavy": 9.8,
+        "heavy": 9.7,
         "bike": 3.5,
         "pedestrian": 7.3
       },
-      "start": "2025-11-17",
-      "end": "2026-11-15"
+      "start": "2025-12-01",
+      "end": "2026-11-29"
     },
     "associated_travaux": [
       {
@@ -2971,23 +2971,23 @@
     },
     "year": {
       "modes": {
-        "car": 2289272,
-        "heavy": 87636,
-        "bike": 82639,
-        "pedestrian": 49482,
-        "night": 424936
+        "car": 2282025,
+        "heavy": 87010,
+        "bike": 82468,
+        "pedestrian": 49533,
+        "night": 426436
       },
       "days_with_data": 364,
       "coverage": 1.0,
-      "v85": 49.7,
-      "v85_hours": 63,
+      "v85": 49.9,
+      "v85_hours": 62,
       "per_day": {
-        "vehicles": 6530,
-        "cars": 6289,
-        "heavy": 241,
+        "vehicles": 6508,
+        "cars": 6269,
+        "heavy": 239,
         "bikes": 227,
         "pedestrians": 136,
-        "night": 1167
+        "night": 1172
       },
       "active_pct": 5.3,
       "mode_pct": {
@@ -2996,8 +2996,8 @@
         "bike": 3.3,
         "pedestrian": 2.0
       },
-      "start": "2025-11-17",
-      "end": "2026-11-15"
+      "start": "2025-12-01",
+      "end": "2026-11-29"
     },
     "associated_travaux": [
       {
@@ -3337,33 +3337,33 @@
     },
     "year": {
       "modes": {
-        "car": 1035324,
-        "heavy": 44021,
-        "bike": 73232,
-        "pedestrian": 40960,
-        "night": 159338
+        "car": 1047867,
+        "heavy": 45398,
+        "bike": 73157,
+        "pedestrian": 40805,
+        "night": 165834
       },
       "days_with_data": 364,
       "coverage": 1.0,
-      "v85": 58.4,
-      "v85_hours": 63,
+      "v85": 58.3,
+      "v85_hours": 62,
       "per_day": {
-        "vehicles": 2965,
-        "cars": 2844,
-        "heavy": 121,
+        "vehicles": 3003,
+        "cars": 2879,
+        "heavy": 125,
         "bikes": 201,
-        "pedestrians": 113,
-        "night": 438
+        "pedestrians": 112,
+        "night": 456
       },
-      "active_pct": 9.6,
+      "active_pct": 9.4,
       "mode_pct": {
-        "car": 86.7,
-        "heavy": 3.7,
+        "car": 86.8,
+        "heavy": 3.8,
         "bike": 6.1,
         "pedestrian": 3.4
       },
-      "start": "2025-11-17",
-      "end": "2026-11-15"
+      "start": "2025-12-01",
+      "end": "2026-11-29"
     },
     "profile": {
       "road_width_m": 5.2,
@@ -3381,7 +3381,7 @@
       "congestion_pct": null,
       "safety_10": 6.0,
       "quality_10": 3.0,
-      "fetched_at": "2026-11-16"
+      "fetched_at": "2026-11-30"
     },
     "associated_travaux": [
       {
@@ -3721,33 +3721,33 @@
     },
     "year": {
       "modes": {
-        "car": 800316,
-        "heavy": 31677,
-        "bike": 83323,
-        "pedestrian": 56165,
-        "night": 213483
+        "car": 803695,
+        "heavy": 32533,
+        "bike": 82830,
+        "pedestrian": 56161,
+        "night": 227789
       },
       "days_with_data": 354,
       "coverage": 0.97,
-      "v85": 44.1,
-      "v85_hours": 61,
+      "v85": 44.0,
+      "v85_hours": 62,
       "per_day": {
-        "vehicles": 2350,
-        "cars": 2261,
-        "heavy": 89,
-        "bikes": 235,
+        "vehicles": 2362,
+        "cars": 2270,
+        "heavy": 92,
+        "bikes": 234,
         "pedestrians": 159,
-        "night": 603
+        "night": 643
       },
-      "active_pct": 14.4,
+      "active_pct": 14.3,
       "mode_pct": {
         "car": 82.4,
         "heavy": 3.3,
-        "bike": 8.6,
+        "bike": 8.5,
         "pedestrian": 5.8
       },
-      "start": "2025-11-17",
-      "end": "2026-11-15"
+      "start": "2025-12-01",
+      "end": "2026-11-29"
     },
     "profile": {
       "road_width_m": 4.0,
@@ -3765,7 +3765,7 @@
       "congestion_pct": 20.0,
       "safety_10": 7.0,
       "quality_10": 6.0,
-      "fetched_at": "2026-11-16"
+      "fetched_at": "2026-11-30"
     },
     "associated_travaux": [
       {
@@ -4023,33 +4023,33 @@
     },
     "year": {
       "modes": {
-        "car": 207253,
-        "heavy": 43629,
-        "bike": 2360,
-        "pedestrian": 7638,
-        "night": 52900
+        "car": 207245,
+        "heavy": 42097,
+        "bike": 2288,
+        "pedestrian": 7606,
+        "night": 52343
       },
       "days_with_data": 364,
       "coverage": 1.0,
-      "v85": 26.7,
-      "v85_hours": 59,
+      "v85": 26.6,
+      "v85_hours": 60,
       "per_day": {
-        "vehicles": 689,
+        "vehicles": 685,
         "cars": 569,
-        "heavy": 120,
+        "heavy": 116,
         "bikes": 6,
         "pedestrians": 21,
-        "night": 145
+        "night": 144
       },
       "active_pct": 3.8,
       "mode_pct": {
-        "car": 79.4,
-        "heavy": 16.7,
+        "car": 79.9,
+        "heavy": 16.2,
         "bike": 0.9,
         "pedestrian": 2.9
       },
-      "start": "2025-11-17",
-      "end": "2026-11-15"
+      "start": "2025-12-01",
+      "end": "2026-11-29"
     },
     "profile": {
       "road_width_m": 4.0,
@@ -4067,7 +4067,7 @@
       "congestion_pct": 25.0,
       "safety_10": 6.0,
       "quality_10": 8.0,
-      "fetched_at": "2026-11-16"
+      "fetched_at": "2026-11-30"
     },
     "associated_travaux": []
   },
@@ -4314,33 +4314,33 @@
     },
     "year": {
       "modes": {
-        "car": 232956,
-        "heavy": 11075,
-        "bike": 33000,
-        "pedestrian": 46679,
-        "night": 39396
+        "car": 233515,
+        "heavy": 10136,
+        "bike": 32637,
+        "pedestrian": 46553,
+        "night": 44297
       },
       "days_with_data": 363,
       "coverage": 1.0,
       "v85": 41.6,
-      "v85_hours": 60,
+      "v85_hours": 61,
       "per_day": {
-        "vehicles": 672,
-        "cars": 642,
-        "heavy": 31,
-        "bikes": 91,
-        "pedestrians": 129,
-        "night": 109
+        "vehicles": 671,
+        "cars": 643,
+        "heavy": 28,
+        "bikes": 90,
+        "pedestrians": 128,
+        "night": 122
       },
-      "active_pct": 24.6,
+      "active_pct": 24.5,
       "mode_pct": {
-        "car": 72.0,
-        "heavy": 3.4,
-        "bike": 10.2,
+        "car": 72.3,
+        "heavy": 3.1,
+        "bike": 10.1,
         "pedestrian": 14.4
       },
-      "start": "2025-11-17",
-      "end": "2026-11-15"
+      "start": "2025-12-01",
+      "end": "2026-11-29"
     },
     "profile": {
       "road_width_m": 5.3,
@@ -4358,7 +4358,7 @@
       "congestion_pct": 5.0,
       "safety_10": 4.0,
       "quality_10": 5.0,
-      "fetched_at": "2026-11-16"
+      "fetched_at": "2026-11-30"
     },
     "associated_travaux": []
   },
@@ -4501,33 +4501,33 @@
     },
     "year": {
       "modes": {
-        "car": 83560,
-        "heavy": 8507,
-        "bike": 4667,
-        "pedestrian": 7465,
-        "night": 12125
+        "car": 83265,
+        "heavy": 8496,
+        "bike": 4665,
+        "pedestrian": 7487,
+        "night": 11904
       },
       "days_with_data": 361,
       "coverage": 0.99,
       "v85": 31.1,
-      "v85_hours": 57,
+      "v85_hours": 58,
       "per_day": {
-        "vehicles": 255,
+        "vehicles": 254,
         "cars": 231,
         "heavy": 24,
         "bikes": 13,
         "pedestrians": 21,
-        "night": 34
+        "night": 33
       },
-      "active_pct": 11.6,
+      "active_pct": 11.7,
       "mode_pct": {
-        "car": 80.2,
+        "car": 80.1,
         "heavy": 8.2,
         "bike": 4.5,
         "pedestrian": 7.2
       },
-      "start": "2025-11-17",
-      "end": "2026-11-15"
+      "start": "2025-12-01",
+      "end": "2026-11-29"
     },
     "associated_travaux": []
   }
